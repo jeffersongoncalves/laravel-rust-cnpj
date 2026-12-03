@@ -2,6 +2,10 @@
 
 # Laravel Rust CNPJ
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-cnpj?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-cnpj/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-cnpj/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-cnpj/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-cnpj?style=flat-square)](LICENSE.md)
+
 Brazilian CNPJ (company ID) tools for [Laravel for Rust](https://laravel.com/rust):
 
 - validation of both the numeric format and the alphanumeric one that starts in July 2026;
