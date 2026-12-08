@@ -22,7 +22,7 @@ Rust port of [jeffersongoncalves/laravel-cnpj](https://github.com/jeffersongonca
 
 ```toml
 [dependencies]
-laravel-rust-cnpj = "0.2"
+jeffersongoncalves-laravel-rust-cnpj = "0.2"
 ```
 
 ```rust

@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-cnpj"
+name = "jeffersongoncalves-laravel-rust-cnpj"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Brazilian CNPJ for Laravel for Rust: numeric and alphanumeric val
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-cnpj"
 keywords = ["laravel", "cnpj", "brazil", "validation", "receita-federal"]
+
+[lib]
+name = "laravel_rust_cnpj"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
